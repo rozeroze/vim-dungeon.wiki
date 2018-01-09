@@ -11,8 +11,8 @@ plugin形式に変更する際にautoloadで躓き、0から作り直すとい�
 プロジェクトについて自省する  
 
 ### timid-keeper
-issueのタグ
-開始時にkeeperを隠していた頃のTODOメモなどを意味する
+issueのタグ  
+開始時にkeeperを隠していた頃のTODOメモなどを意味する  
 
 ### 無題
 something write
